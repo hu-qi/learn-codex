@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #ffffff;
+  --color-text: #18181b;
+  --color-border: #e4e4e7;
+  --color-muted: #71717a;
+  --color-accent: #3b82f6;
+}
+
+.dark {
+  --color-bg: #09090b;
+  --color-text: #fafafa;
+  --color-border: #27272a;
+  --color-muted: #a1a1aa;
+  --color-accent: #60a5fa;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+code, pre {
+  font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+}
+
+/* Prose custom styles for markdown content */
+.prose-custom {
+  max-width: 65ch;
+  line-height: 1.75;
+  color: var(--color-text);
+}
+
+.prose-custom h1 { font-size: 2rem; font-weight: 700; margin: 2rem 0 1rem; }
+.prose-custom h2 { font-size: 1.5rem; font-weight: 600; margin: 1.75rem 0 0.75rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--color-border); }
+.prose-custom h3 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
+.prose-custom h4 { font-size: 1.1rem; font-weight: 600; margin: 1.25rem 0 0.5rem; }
+
+.prose-custom p { margin: 0.75rem 0; }
+.prose-custom ul, .prose-custom ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+.prose-custom ul { list-style-type: disc; }
+.prose-custom ol { list-style-type: decimal; }
+.prose-custom li { margin: 0.25rem 0; }
+.prose-custom li > p { margin: 0; }
+
+.prose-custom blockquote {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.prose-custom blockquote.hero-callout {
+  border-left-width: 4px;
+  font-size: 1.05rem;
+}
+
+.prose-custom code {
+  font-size: 0.875em;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  background: var(--color-border);
+}
+
+.prose-custom pre {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  background: #1e1e2e;
+  color: #cdd6f4;
+}
+
+.prose-custom pre code {
+  background: none;
+  padding: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.prose-custom pre.code-block {
+  position: relative;
+}
+
+.prose-custom pre.code-block::before {
+  content: attr(data-language);
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #6c7086;
+  letter-spacing: 0.05em;
+}
+
+.prose-custom pre.ascii-diagram {
+  background: var(--color-border);
+  color: var(--color-text);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  padding: 1rem;
+}
+
+.prose-custom table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+}
+
+.prose-custom th, .prose-custom td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.prose-custom th {
+  font-weight: 600;
+  background: var(--color-border);
+}
+
+.prose-custom a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose-custom a:hover {
+  opacity: 0.8;
+}
+
+.prose-custom hr {
+  margin: 1.5rem 0;
+  border-color: var(--color-border);
+}
+
+.prose-custom img {
+  max-width: 100%;
+  border-radius: 0.5rem;
+}
+
+.prose-custom strong { font-weight: 700; }
+.prose-custom em { font-style: italic; }
+
+/* Highlight.js theme (Catppuccin Mocha inspired) */
+pre code.hljs { background: transparent; }
+
+.hljs-keyword { color: #cba6f7; }
+.hljs-string { color: #a6e3a1; }
+.hljs-comment { color: #6c7086; font-style: italic; }
+.hljs-function { color: #89b4fa; }
+.hljs-number { color: #fab387; }
+.hljs-built_in { color: #f9e2af; }
+.hljs-type { color: #f9e2af; }
+.hljs-attr { color: #fab387; }
+.hljs-literal { color: #89dceb; }
+.hljs-title { color: #89b4fa; }
+.hljs-variable { color: #cdd6f4; }
+.hljs-params { color: #cdd6f4; }
+.hljs-symbol { color: #f38ba8; }
+.hljs-bullet { color: #f5e0dc; }
+.hljs-meta { color: #6c7086; }
+.hljs-addition { color: #a6e3a1; }
+.hljs-deletion { color: #f38ba8; }
+.hljs-section { color: #89b4fa; font-weight: bold; }
+.hljs-selector-tag { color: #f38ba8; }
+.hljs-selector-class { color: #f9e2af; }
+.hljs-selector-id { color: #89b4fa; }

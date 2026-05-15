@@ -1,0 +1,239 @@
+{
+  "version": "1.0",
+  "description": "Mapping from tutorial courses to Codex source code references",
+  "courses": {
+    "s01": {
+      "title": "The Agent Loop",
+      "codex_module": "codex-rs/core/",
+      "source_refs": [
+        {
+          "file": "codex-rs/core/src/client.rs",
+          "description": "Main Agent Loop with Responses API",
+          "functions": ["submit", "build_request", "execute_tool"]
+        },
+        {
+          "file": "codex-rs/core/src/codex_thread.rs",
+          "description": "Thread management",
+          "functions": ["CodexThread", "new", "add_message"]
+        }
+      ],
+      "python_file": "agents/s01_agent_loop.py",
+      "typescript_file": "agents-ts/s01-agent-loop.ts",
+      "key_concepts": ["while loop", "Responses API", "tool_calls", "tool_result"]
+    },
+    "s02": {
+      "title": "Tool System",
+      "codex_module": "codex-rs/tools/",
+      "source_refs": [
+        {
+          "file": "codex-rs/tools/src/tool_definition.rs",
+          "description": "Tool definition schema",
+          "functions": ["ToolDefinition"]
+        },
+        {
+          "file": "codex-rs/tools/src/responses_api.rs",
+          "description": "Responses API adapter",
+          "functions": ["to_function_tool", "from_function_call"]
+        },
+        {
+          "file": "codex-rs/tools/src/shell_tool.rs",
+          "description": "Shell command tool",
+          "functions": ["ShellTool", "execute"]
+        }
+      ],
+      "python_file": "agents/s02_tool_use.py",
+      "typescript_file": "agents-ts/s02-tool-use.ts",
+      "key_concepts": ["ToolSpec", "ToolExecutor", "bash", "read_file", "write_file"]
+    },
+    "s03": {
+      "title": "Todo Write",
+      "codex_module": "codex-rs/core/",
+      "source_refs": [
+        {
+          "file": "codex-rs/core/src/skills.rs",
+          "description": "Skill system with two-layer injection",
+          "functions": ["SkillsManager", "scan", "load_skill", "inject_skill_list"]
+        }
+      ],
+      "python_file": "agents/s03_todo_write.py",
+      "typescript_file": "agents-ts/s03-todo-write.ts",
+      "key_concepts": ["SkillMetadata", "SKILL.md", "two-layer injection", "load_skill"]
+    },
+    "s04": {
+      "title": "Subagent",
+      "codex_module": "codex-rs/core/",
+      "source_refs": [
+        {
+          "file": "codex-rs/core/src/compact.rs",
+          "description": "Local context compression",
+          "functions": ["micro_compact", "auto_compact"]
+        },
+        {
+          "file": "codex-rs/core/src/compact_remote.rs",
+          "description": "Remote context compression",
+          "functions": ["compact_remote"]
+        }
+      ],
+      "python_file": "agents/s04_subagent.py",
+      "typescript_file": "agents-ts/s04-subagent.ts",
+      "key_concepts": ["micro_compact", "auto_compact", "compact tool", "token threshold"]
+    },
+    "s05": {
+      "title": "Skill Loading",
+      "codex_module": "codex-rs/codex-mcp/",
+      "source_refs": [
+        {
+          "file": "codex-rs/codex-mcp/src/mcp_connection_manager.rs",
+          "description": "MCP connection lifecycle",
+          "functions": ["McpConnectionManager", "start_server", "discover_tools"]
+        },
+        {
+          "file": "codex-rs/rmcp-client/src/client.rs",
+          "description": "MCP protocol client",
+          "functions": ["McpClient", "initialize", "list_tools", "call_tool"]
+        }
+      ],
+      "python_file": "agents/s05_skill_loading.py",
+      "typescript_file": "agents-ts/s05-skill-loading.ts",
+      "key_concepts": ["MCP", "connection manager", "tool discovery", "protocol communication"]
+    },
+    "s06": {
+      "title": "Context Compact",
+      "codex_module": "codex-rs/sandboxing/",
+      "source_refs": [
+        {
+          "file": "codex-rs/sandboxing/src/sandbox.rs",
+          "description": "Sandbox trait definition",
+          "functions": ["Sandbox", "apply", "check_command"]
+        },
+        {
+          "file": "codex-rs/sandboxing/src/seatbelt.rs",
+          "description": "macOS Seatbelt implementation",
+          "functions": ["SeatbeltSandbox"]
+        }
+      ],
+      "python_file": "agents/s06_context_compact.py",
+      "typescript_file": "agents-ts/s06-context-compact.ts",
+      "key_concepts": ["sandbox", "Seatbelt", "Landlock", "dangerous command filtering"]
+    },
+    "s07": {
+      "title": "TUI Interface",
+      "codex_module": "codex-rs/tui/",
+      "source_refs": [
+        {
+          "file": "codex-rs/tui/src/app.rs",
+          "description": "Main TUI application",
+          "functions": ["App", "run", "ui", "handle_input"]
+        },
+        {
+          "file": "codex-rs/tui/src/chatwidget.rs",
+          "description": "Chat display widget",
+          "functions": ["ChatWidget", "render"]
+        },
+        {
+          "file": "codex-rs/tui/src/bottom_pane/footer.rs",
+          "description": "Footer bar",
+          "functions": ["Footer", "render"]
+        }
+      ],
+      "python_file": "agents/s07_tui_interface.py",
+      "typescript_file": "agents-ts/s07-tui-interface.ts",
+      "key_concepts": ["TUI", "event loop", "component-based", "rich rendering"]
+    },
+    "s08": {
+      "title": "Configuration System",
+      "codex_module": "codex-rs/config/",
+      "source_refs": [
+        {
+          "file": "codex-rs/config/src/lib.rs",
+          "description": "Configuration loader",
+          "functions": ["ConfigLoader", "load", "merge"]
+        },
+        {
+          "file": "codex-rs/core/src/config/config.rs",
+          "description": "Configuration types",
+          "functions": ["Config", "ModelConfig", "ToolsConfig"]
+        }
+      ],
+      "python_file": "agents/s08_configuration.py",
+      "typescript_file": "agents-ts/s08-configuration.ts",
+      "key_concepts": ["ConfigLayer", "priority merging", "TOML", "env override"]
+    },
+    "s09": {
+      "title": "CLI Commands",
+      "codex_module": "codex-rs/cli/",
+      "source_refs": [
+        {
+          "file": "codex-rs/cli/src/main.rs",
+          "description": "CLI entry point",
+          "functions": ["main", "Cli"]
+        },
+        {
+          "file": "codex-rs/cli/src/args.rs",
+          "description": "Argument definitions",
+          "functions": ["Commands", "ThreadCommands", "ConfigCommands"]
+        }
+      ],
+      "python_file": "agents/s09_cli_commands.py",
+      "typescript_file": "agents-ts/s09-cli-commands.ts",
+      "key_concepts": ["subcommands", "argparse/clap", "thread", "config", "skill"]
+    },
+    "s10": {
+      "title": "App Server Architecture",
+      "codex_module": "codex-rs/app-server/",
+      "source_refs": [
+        {
+          "file": "codex-rs/app-server/src/server.rs",
+          "description": "Server implementation",
+          "functions": ["AppServer", "run"]
+        },
+        {
+          "file": "codex-rs/app-server-protocol/src/protocol/v2.rs",
+          "description": "V2 protocol definition",
+          "functions": ["ServerMessage", "ThreadCreated", "TurnCompleted"]
+        }
+      ],
+      "python_file": "agents/s10_app_server.py",
+      "typescript_file": "agents-ts/s10-app-server.ts",
+      "key_concepts": ["client-server", "TCP", "event broadcast", "thread management"]
+    },
+    "s11": {
+      "title": "Execution Policy",
+      "codex_module": "codex-rs/execpolicy/",
+      "source_refs": [
+        {
+          "file": "codex-rs/execpolicy/src/lib.rs",
+          "description": "Execution policy",
+          "functions": ["ExecutionPolicy", "check_command", "check_tool"]
+        },
+        {
+          "file": "codex-rs/core/src/guardian/mod.rs",
+          "description": "Approval system",
+          "functions": ["Guardian", "check", "request_approval"]
+        }
+      ],
+      "python_file": "agents/s11_exec_policy.py",
+      "typescript_file": "agents-ts/s11-exec-policy.ts",
+      "key_concepts": ["policy", "resource limits", "approval", "dangerous patterns", "Guardian"]
+    },
+    "s12": {
+      "title": "Advanced Features",
+      "codex_module": "codex-rs/thread-store/",
+      "source_refs": [
+        {
+          "file": "codex-rs/thread-store/src/lib.rs",
+          "description": "Thread persistence with SQLite",
+          "functions": ["ThreadStore", "save_thread", "load_thread"]
+        },
+        {
+          "file": "codex-rs/memories/src/lib.rs",
+          "description": "Memory system with embeddings",
+          "functions": ["MemoryStore", "add_memory", "search_memories"]
+        }
+      ],
+      "python_file": "agents/s12_advanced_features.py",
+      "typescript_file": "agents-ts/s12-advanced-features.ts",
+      "key_concepts": ["SQLite", "thread persistence", "memories", "vector search", "analytics"]
+    }
+  }
+}

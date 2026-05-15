@@ -1,0 +1,15 @@
+# Codex Configuration Template
+# Copy to ~/.codex/config.toml and customize
+
+[model]
+name = "{{MODEL_NAME}}"  # o3-mini | gpt-4o | gpt-4-turbo
+
+[approval]
+mode = "{{APPROVAL_MODE}}"  # suggest | auto-edit | full-auto
+
+[sandbox]
+enabled = true
+timeout = {{SANDBOX_TIMEOUT}}  # seconds
+
+[context]
+compact_threshold = {{COMPACT_THRESHOLD}}  # tokens

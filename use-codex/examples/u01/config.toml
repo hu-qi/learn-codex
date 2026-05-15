@@ -1,0 +1,5 @@
+# Codex Configuration - Getting Started (u01)
+# Version: Codex >= 0.1.0
+
+[model]
+name = "o3-mini"

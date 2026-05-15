@@ -1,0 +1,22 @@
+{
+  "meta": { "title": "Codex を学ぶ", "description": "AI コーディングエージェントをゼロから構築、一度に一つの概念" },
+  "nav": { "timeline": "タイムライン", "compare": "比較", "layers": "階層" },
+  "hero": { "title": "Codex を学ぶ", "subtitle": "AI コーディングエージェントをゼロから構築、一度に一つの概念", "codex_ref": "OpenAI Codex ソースコードベース" },
+  "sessions": {
+    "s01": "Agent ループ", "s02": "ツールシステム", "s03": "TodoWrite", "s04": "サブエージェント",
+    "s05": "スキル読み込み", "s06": "コンテキスト圧縮", "s07": "TUI インターフェース", "s08": "設定システム",
+    "s09": "CLI コマンド", "s10": "アプリサーバー", "s11": "実行ポリシー", "s12": "高度な機能"
+  },
+  "layer_labels": {
+    "tools": "ツールと実行", "planning": "計画と調整", "memory": "メモリ管理",
+    "interface": "インターフェース", "architecture": "アーキテクチャ", "security": "セキュリティ", "advanced": "高度"
+  },
+  "tabs": { "learn": "学習", "simulate": "シミュレート", "code": "コード", "deepDive": "詳細" },
+  "version": { "codexModule": "Codex モジュール", "prev": "前へ", "next": "次へ", "executionFlow": "実行フロー", "architecture": "アーキテクチャ", "whatsNew": "新規追加", "keyInsight": "重要洞察" },
+  "use_sessions": {
+    "u01": "クイックスタート", "u02": "コアワークフロー", "u03": "スキル開発", "u04": "設定とセキュリティ",
+    "u05": "MCP 統合", "u06": "コラボレーション", "u07": "高度な使用法", "u08": "実践プロジェクト", "u09": "トラブルシューティング"
+  },
+  "use_tabs": { "guide": "ガイド", "handsOn": "実践", "crossRef": "相互参照", "keyInsight": "重要ポイント" },
+  "use_hero": { "title": "Codex を使う", "subtitle": "Codex CLI で AI 支援コーディングをマスター", "description": "インストール、設定、スキル、MCP、本番ワークフローの実用ガイド" }
+}

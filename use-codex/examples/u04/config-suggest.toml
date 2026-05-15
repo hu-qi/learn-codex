@@ -1,0 +1,11 @@
+# Execution Policy: Suggest (Safest)
+# Codex >= 0.1.0
+
+[model]
+name = "o3-mini"
+
+[approval]
+mode = "suggest"
+
+[sandbox]
+enabled = true

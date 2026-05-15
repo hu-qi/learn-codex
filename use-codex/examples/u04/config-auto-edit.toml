@@ -1,0 +1,11 @@
+# Execution Policy: Auto-Edit (Balanced)
+# Codex >= 0.1.0
+
+[model]
+name = "o3-mini"
+
+[approval]
+mode = "auto-edit"
+
+[sandbox]
+enabled = true

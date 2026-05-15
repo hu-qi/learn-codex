@@ -1,0 +1,9 @@
+{
+  "name": "slack",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-slack"],
+  "env": {
+    "SLACK_BOT_TOKEN": "xoxb-your-token-here"
+  },
+  "_comment": "Replace SLACK_BOT_TOKEN with your actual Slack Bot Token. Never commit real tokens to version control."
+}

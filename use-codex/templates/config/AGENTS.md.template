@@ -1,0 +1,30 @@
+<!--
+  AGENTS.md Template - Project conventions for Codex CLI
+
+  Placeholders (replace before use):
+    {{PROJECT_NAME}}        - Required. Your project name (e.g., "My API Server")
+    {{CODING_STANDARD_1}}   - Required. Primary coding rule (e.g., "Use TypeScript strict mode")
+    {{CODING_STANDARD_2}}   - Optional. Secondary coding rule (e.g., "Follow ESLint configuration")
+    {{TEST_REQUIREMENT_1}}  - Required. Primary test rule (e.g., "Write unit tests for all functions")
+    {{TEST_REQUIREMENT_2}}  - Optional. Secondary test rule (e.g., "Maintain > 80% test coverage")
+
+  Usage:
+    1. Copy this file to your project root as AGENTS.md
+    2. Replace all {{PLACEHOLDER}} values with your project's conventions
+    3. Codex will read these conventions to align its output with your standards
+-->
+
+# {{PROJECT_NAME}}
+
+## Coding Standards
+- {{CODING_STANDARD_1}}
+- {{CODING_STANDARD_2}}
+
+## Testing
+- {{TEST_REQUIREMENT_1}}
+- {{TEST_REQUIREMENT_2}}
+
+## Security
+- Never commit API keys or secrets
+- Use environment variables for configuration
+- Review all AI-generated code before accepting

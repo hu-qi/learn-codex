@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "description": "Cross-reference mappings between use-codex (u01-u09) and learn-codex (s01-s12)",
+  "mappings": {
+    "u01": {
+      "title": "Getting Started",
+      "refs": [
+        { "learn_course": "s01", "relation": "Agent Loop is the core concept behind Codex CLI", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s08", "relation": "Configuration system explained in depth", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u02": {
+      "title": "Core Workflows",
+      "refs": [
+        { "learn_course": "s01", "relation": "Agent Loop drives all workflows", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s02", "relation": "Tool System enables code generation and modification", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u03": {
+      "title": "Skill Development",
+      "refs": [
+        { "learn_course": "s03", "relation": "TodoWrite is a built-in Skill example", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s05", "relation": "Skill Loading mechanism (two-layer injection)", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u04": {
+      "title": "Configuration & Security",
+      "refs": [
+        { "learn_course": "s08", "relation": "Configuration system architecture (multi-layer, TOML)", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s11", "relation": "Execution Policy and Guardian system", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u05": {
+      "title": "MCP Integration",
+      "refs": [
+        { "learn_course": "s05", "relation": "MCP connection manager and tool discovery", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u06": {
+      "title": "Collaboration & Team",
+      "refs": [
+        { "learn_course": "s06", "relation": "Context Compact enables long sessions", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s10", "relation": "App Server supports multi-client architecture", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u07": {
+      "title": "Advanced Usage",
+      "refs": [
+        { "learn_course": "s11", "relation": "Execution Policy for fine-grained control", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s08", "relation": "Configuration for performance tuning", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s06", "relation": "Context Compact for optimizing long conversations", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u08": {
+      "title": "Real-World Projects",
+      "refs": [
+        { "learn_course": "s01", "relation": "Complete Agent Loop in production", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s02", "relation": "Tool System in production workflows", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s12", "relation": "Advanced features for production use", "link_pattern": "/{locale}/{version}" }
+      ]
+    },
+    "u09": {
+      "title": "Troubleshooting & FAQ",
+      "refs": [
+        { "learn_course": "s01", "relation": "Agent Loop common failure modes", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s11", "relation": "Execution Policy permission issues", "link_pattern": "/{locale}/{version}" },
+        { "learn_course": "s06", "relation": "Context overflow and compact issues", "link_pattern": "/{locale}/{version}" }
+      ]
+    }
+  }
+}

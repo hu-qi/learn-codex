@@ -1,0 +1,22 @@
+{
+  "meta": { "title": "学习 Codex", "description": "从零开始构建 AI 编码代理，一次一个概念" },
+  "nav": { "timeline": "时间线", "compare": "对比", "layers": "层级" },
+  "hero": { "title": "学习 Codex", "subtitle": "从零开始构建 AI 编码代理，一次一个概念", "codex_ref": "基于 OpenAI Codex 源码" },
+  "sessions": {
+    "s01": "Agent 循环", "s02": "工具系统", "s03": "待办写入", "s04": "子代理",
+    "s05": "技能加载", "s06": "上下文压缩", "s07": "TUI 界面", "s08": "配置系统",
+    "s09": "CLI 命令", "s10": "应用服务器", "s11": "执行策略", "s12": "高级特性"
+  },
+  "layer_labels": {
+    "tools": "工具与执行", "planning": "规划与协调", "memory": "内存管理",
+    "interface": "界面", "architecture": "架构", "security": "安全", "advanced": "高级"
+  },
+  "tabs": { "learn": "学习", "simulate": "模拟", "code": "代码", "deepDive": "深入" },
+  "version": { "codexModule": "Codex 模块", "prev": "上一课", "next": "下一课", "executionFlow": "执行流程", "architecture": "架构", "whatsNew": "新增内容", "keyInsight": "关键洞察" },
+  "use_sessions": {
+    "u01": "快速上手", "u02": "核心工作流", "u03": "技能开发", "u04": "配置与安全",
+    "u05": "MCP 集成", "u06": "协作与团队", "u07": "高级用法", "u08": "实战项目", "u09": "排障与 FAQ"
+  },
+  "use_tabs": { "guide": "指南", "handsOn": "实操", "crossRef": "交叉引用", "keyInsight": "核心要点" },
+  "use_hero": { "title": "使用 Codex", "subtitle": "掌握 Codex CLI 进行 AI 辅助编码", "description": "安装、配置、技能、MCP 和生产工作流的实用指南" }
+}

@@ -1,0 +1,18 @@
+# Advanced Configuration
+# Codex >= 0.1.0
+
+[model]
+name = "o3-mini"
+
+[model.reasoning]
+effort = "high"
+
+[context]
+compact_threshold = 50000
+
+[approval]
+mode = "auto-edit"
+
+[sandbox]
+enabled = true
+timeout = 180

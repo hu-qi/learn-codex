@@ -1,0 +1,22 @@
+{
+  "meta": { "title": "Learn Codex", "description": "Learn OpenAI Codex Agent Harness from scratch, one concept at a time" },
+  "nav": { "timeline": "Timeline", "compare": "Compare", "layers": "Layers" },
+  "hero": { "title": "Learn Codex", "subtitle": "Build an AI coding agent from scratch, one concept at a time", "codex_ref": "Based on OpenAI Codex source code" },
+  "sessions": {
+    "s01": "The Agent Loop", "s02": "Tool System", "s03": "TodoWrite", "s04": "Subagent",
+    "s05": "Skill Loading", "s06": "Context Compact", "s07": "TUI Interface", "s08": "Configuration",
+    "s09": "CLI Commands", "s10": "App Server", "s11": "Execution Policy", "s12": "Advanced Features"
+  },
+  "layer_labels": {
+    "tools": "Tools & Execution", "planning": "Planning & Coordination", "memory": "Memory Management",
+    "interface": "Interface", "architecture": "Architecture", "security": "Security", "advanced": "Advanced"
+  },
+  "tabs": { "learn": "Learn", "simulate": "Simulate", "code": "Code", "deepDive": "Deep Dive" },
+  "version": { "codexModule": "Codex Module", "prev": "Previous", "next": "Next", "executionFlow": "Execution Flow", "architecture": "Architecture", "whatsNew": "What's New", "keyInsight": "Key Insight" },
+  "use_sessions": {
+    "u01": "Getting Started", "u02": "Core Workflows", "u03": "Skill Development", "u04": "Configuration & Security",
+    "u05": "MCP Integration", "u06": "Collaboration & Team", "u07": "Advanced Usage", "u08": "Real-World Projects", "u09": "Troubleshooting & FAQ"
+  },
+  "use_tabs": { "guide": "Guide", "handsOn": "Hands-On", "crossRef": "Cross Ref", "keyInsight": "Key Insight" },
+  "use_hero": { "title": "Use Codex", "subtitle": "Master the Codex CLI for AI-assisted coding", "description": "Practical guides for installation, configuration, skills, MCP, and production workflows" }
+}

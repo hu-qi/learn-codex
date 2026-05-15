@@ -1,0 +1,13 @@
+# ⚠️ WARNING: Execution Policy: Full-Auto (High Risk)
+# This configuration automatically approves ALL operations.
+# Only use in fully trusted environments (e.g., isolated CI containers).
+# Codex >= 0.1.0
+
+[model]
+name = "o3-mini"
+
+[approval]
+mode = "full-auto"
+
+[sandbox]
+enabled = true

@@ -1,0 +1,9 @@
+{
+  "name": "github",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-github"],
+  "env": {
+    "GITHUB_TOKEN": "ghp-your-token-here"
+  },
+  "_comment": "Replace GITHUB_TOKEN with your actual GitHub Personal Access Token. Never commit real tokens to version control."
+}

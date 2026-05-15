@@ -1,0 +1,7 @@
+{
+  "name": "{{SERVER_NAME}}",
+  "command": "{{COMMAND}}",
+  "args": {{ARGS}},
+  "env": {{ENV}},
+  "_comment": "Replace placeholder values with actual credentials. Never commit real tokens to version control."
+}
