@@ -36,6 +36,7 @@ out/
 # IDE
 .vscode/
 .idea/
+.arts/
 *.swp
 *.swo
 
@@ -59,5 +60,8 @@ web/public/use-docs/
 web/public/use-codex/
 web/public/agents/
 
-# Codex source (submodule reference)
+# Codex source (external reference)
 codex/
+
+# Empty skills directory
+skills/
